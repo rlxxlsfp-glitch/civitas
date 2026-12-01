@@ -1,0 +1,18 @@
+{
+  "id": "/civitas/?app=civitas-tonghapsahoe2",
+  "name": "Civitas · 통합사회2",
+  "short_name": "Civitas",
+  "description": "통합사회2 개념 정리와 기출형 문제",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "lang": "ko",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
